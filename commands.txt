@@ -1,0 +1,9 @@
+PodKats Command List
+Prefix: + (Configurable in .env)
+
++j    - Summon KatBot to your current voice channel.
++l   - Dismiss KatBot from the voice channel.
++r - Triggers KatBot to analyze the transcript buffer and speak a contextual response.
+
+Note: Commands are restricted to the bot owner specified in the .env file.
+Additionally supports full names: +join, +leave, +respond.
