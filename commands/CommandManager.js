@@ -187,27 +187,3 @@ module.exports = {
         }
     }
 };
-            const transcript = transcriptBuffer.getTranscript();
-            if (!transcript || transcript.trim().length === 0) {
-                return message.reply("Nobody's said anything worth responding to yet.");
-            }
-
-            try {
-                // Show typing or some feedback
-                const response = await ai.generateResponse(transcript, true);
-                
-                // Voice delivery
-                if (voiceManager.connection) {
-                    const audioResource = await tts.generateAudioResource(response);
-                    voiceManager.playAudio(audioResource);
-                }
-
-                // Text delivery
-                return message.channel.send(response);
-            } catch (err) {
-                console.error(err);
-                return message.reply("My brain glitched. Try again.");
-            }
-        }
-    }
-};
