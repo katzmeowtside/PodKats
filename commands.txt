@@ -1,9 +1,21 @@
-PodKats Command List
-Prefix: + (Configurable in .env)
+KatBot Command List
+Prefix: +
 
-+j    - Summon KatBot to your current voice channel.
-+l   - Dismiss KatBot from the voice channel.
-+r - Triggers KatBot to analyze the transcript buffer and speak a contextual response.
+Voice Control (OWNER ONLY):
+- +j / +join      : Join the voice channel you are currently in.
+- +l / +leave     : Leave the current voice channel.
+- +r / +respond   : Generate an AI response based on recent voice transcript.
 
-Note: Commands are restricted to the bot owner specified in the .env file.
-Additionally supports full names: +join, +leave, +respond.
+Memory Management (OWNER & CO-HOST):
+- +mn <content>   : Store a new memory for KatBot.
+- +ml             : List all stored memories.
+- +m-e            : Interactively select and edit a memory.
+- +md             : Interactively select and delete a memory.
+
+Narrative & Storytelling (OWNER ONLY):
+- +vst : Tells a conversational story based on all memories via voice.
+- +vss : Narrates the adventures of SMILEY based on memories via voice.
+
+General:
+- OWNER   : Access to all commands.
+- CO-HOST : Access to Memory Management commands only.
